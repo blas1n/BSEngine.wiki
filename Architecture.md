@@ -2,7 +2,7 @@
 
 ## Architecture (Simple)
 
-![Architecture](https://github.com/blAs1N/BS_Engine/blob/master/image/Architecture.png)
+![Architecture](https://github.com/blAs1N/BS_Engine/blob/master/Image/Architecture.png)
 
 ## Architecture (Detail)
 
